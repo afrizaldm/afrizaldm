@@ -1,16 +1,13 @@
-## Hi there 👋
+# Afrizal
 
-<!--
-**afrizaldm/afrizaldm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer working on payment gateways. I write Go, TypeScript, and C# and publish small, focused open-source developer tools.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [bun-lock-merge](https://github.com/afrizaldm/bun-lock-merge) — three-way merge library, CLI, and Git merge driver for `bun.lock` files. On npm.
+- [csv-dialect](https://github.com/afrizaldm/csv-dialect) — detects the dialect of a decoded CSV sample and maps it to `csv-parse` or Papa Parse options. On npm.
+- [larago](https://github.com/afrizaldm/larago) — Laravel-style web framework in Go: routing, middleware, ORM, auth, migrations, and a CLI.
+
+## Stack
+
+Go · TypeScript · C# · Bun · Node.js
