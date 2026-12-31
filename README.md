@@ -1,4 +1,4 @@
-# Afrizal
+# Mr. President
 
 Software engineer working on payment gateways. I write Go, TypeScript, and C# and publish small, focused open-source developer tools.
 
